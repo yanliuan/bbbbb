@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Super11 床垫 | Super11 Mattress</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">Super11</div>
+      <ul>
+        <li><a href="#home">首页 / Home</a></li>
+        <li><a href="#features">亮点 / Features</a></li>
+        <li><a href="#tech">科技 / Technology</a></li>
+        <li><a href="#reviews">评价 / Reviews</a></li>
+        <li><a href="#about">关于 / About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Super11 床垫</h1>
+      <p>极致舒适，智能支撑。<br>Ultimate Comfort, Intelligent Support.</p>
+      <a class="btn" href="https://shopee.ph/super11_mattress?categoryId=100636&entryPoint=ShopByPDP&itemId=21293494506" target="_blank">立即购买 / Shop Now</a>
+    </div>
+    <img src="https://images.unsplash.com/photo-1605170439002-67d94cbf9a2b?auto=format&fit=crop&w=1600&q=80" alt="Super11 Mattress" class="hero-img">
+  </section>
+
+  <section id="features" class="section">
+    <h2>产品亮点 / Features</h2>
+    <div class="features">
+      <div class="feature">
+        <h3>舒适支撑 / Comfortable Support</h3>
+        <p>五层分区设计，均匀承托身体曲线。</p>
+      </div>
+      <div class="feature">
+        <h3>透气科技 / Breathable Technology</h3>
+        <p>空气流通层结构，整夜保持干爽舒适。</p>
+      </div>
+      <div class="feature">
+        <h3>持久耐用 / Long-lasting Durability</h3>
+        <p>高弹密度记忆棉，10年如新。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="tech" class="section">
+    <h2>材质与科技 / Materials & Technology</h2>
+    <p>采用先进记忆棉、冷凝胶层与透气织物面料，结合人体工学设计，有效缓解压力点并提升睡眠质量。<br>
+    Advanced memory foam and cooling gel layers combined with breathable fabrics deliver pressure relief and improved sleep quality.</p>
+    <img src="https://images.unsplash.com/photo-1616627986066-8f9a2b7b1cb1?auto=format&fit=crop&w=1600&q=80" alt="Tech" class="tech-img">
+  </section>
+
+  <section id="reviews" class="section light">
+    <h2>用户评价 / Customer Reviews</h2>
+    <div class="reviews">
+      <blockquote>"睡眠质量明显提升，早上起来不再腰酸背痛！" – 陈小姐</blockquote>
+      <blockquote>"Best mattress ever! So comfortable and supportive." – John L.</blockquote>
+      <blockquote>"透气性很好，即使夏天也很凉爽。" – 王先生</blockquote>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <h2>关于 Super11 / About Super11</h2>
+    <p>Super11 专注于高端睡眠科技产品，为全球用户带来健康、舒适的睡眠体验。<br>
+    Super11 focuses on premium sleep technology, bringing comfort and health to every customer around the world.</p>
+    <a class="btn" href="https://shopee.ph/super11_mattress?categoryId=100636&entryPoint=ShopByPDP&itemId=21293494506" target="_blank">前往购买 / Buy Now</a>
+  </section>
+
+  <footer>
+    <p>© 2025 Super11. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+          behavior: 'smooth'
+        });
+      });
+    });
+  </script>
+</body>
+</html>
